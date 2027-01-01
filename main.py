@@ -1,6 +1,8 @@
 
 from tache import Tache
 from simulateur import execution_sequentielle, execution_parallele
+from distribution import execution_round_robin
+
 
 
 # Creation des taches
@@ -37,3 +39,6 @@ else:
     print("\n===== COMPARAISON =====")
     print("Temps sequentiel :", temps_seq, "cycles")
     print("Temps parallele :", temps_para, "cycles")
+
+
+execution_round_robin([t1, t2, t3], choix, quantum=2)
